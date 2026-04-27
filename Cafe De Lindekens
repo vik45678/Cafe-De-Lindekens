@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café De Lindekens – Wetteren</title>
+    <meta name="description" content="Gezellig bruin café in Wetteren. Ideale stopplaats voor oldtimers, fietsen en brommers. Leuke events, live optredens en een plezante sfeer.">
+    <style>
+        body {
+            margin: 0;
+            font-family: "Georgia", serif;
+            background-color: #f7f2e9;
+            color: #3b2f2f;
+        }
+
+        header {
+            background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+            background-size: cover;
+            background-position: center;
+            height: 65vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+            margin: 0;
+        }
+
+        header p {
+            font-size: 1.3rem;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
+            margin-top: 10px;
+        }
+
+        nav {
+            background-color: #4a3b32;
+            padding: 12px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: #f7f2e9;
+            margin: 0 18px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 45px 10%;
+        }
+
+        h2 {
+            border-bottom: 3px solid #4a3b32;
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            margin-top: 25px;
+        }
+
+        .menu-item {
+            margin: 10px 0;
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.05rem;
+        }
+
+        .tagline {
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #4a3b32;
+            color: #f7f2e9;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #fffaf0;
+            border-radius: 8px;
+            padding: 18px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+        }
+
+        .review {
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .review strong {
+            display: block;
+            margin-bottom: 3px;
+        }
+
+        .stars {
+            color: #e0a800;
+            font-size: 1rem;
+            margin-bottom: 5px;
+        }
+
+        .contact-line {
+            margin: 5px 0;
+        }
+
+        .cta {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 18px;
+            background-color: #4a3b32;
+            color: #f7f2e9;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 0.95rem;
+        }
+
+        .btn:hover {
+            background-color: #3a2e27;
+        }
+
+        iframe {
+            border-radius: 8px;
+            border: 0;
+        }
+
+        footer {
+            background-color: #4a3b32;
+            color: #f7f2e9;
+            text-align: center;
+            padding: 18px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                height: 55vh;
+                padding: 0 10px;
+            }
+            header h1 {
+                font-size: 2.4rem;
+            }
+            header p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h1>Café De Lindekens</h1>
+            <p>Gezellige bruine kroeg in Wetteren – waar je nog nen goeien dag zegt tegen elkaar.</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#over">Over</a>
+        <a href="#menu">Menu</a>
+        <a href="#events">Events</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="over">
+        <h2>Over Café De Lindekens</h2>
+        <p class="tagline">
+            Ideale stopplaats voor oldtimers, fietsen en brommers – met een plezante sfeer en vriendelijke uitbaters.
+        </p>
+        <div class="info-grid">
+            <div>
+                <p>
+                    Bij Café De Lindekens in Wetteren draait alles rond gezelligheid.  
+                    Een warme bruine kroeg waar je kunt blijven hangen, een babbeltje slaan met de cafébaas
+                    en genieten van een goed glas.
+                </p>
+                <p>
+                    Regelmatig zijn er leuke events: optredens, krulbollen, bijeenkomsten van oldtimers en
+                    vertrek- en aankomstplaatsen voor Vespa- en andere ritten.
+                </p>
+                <div>
+                    <span class="badge">4,4 ★ op Google (93 reviews)</span>
+                    <span class="badge">€ 10–20 per persoon</span>
+                    <span class="badge">Gezellig bruin café</span>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Praktische info</h3>
+                <p class="contact-line"><strong>Adres:</strong><br>Zavelstraat 58<br>9230 Wetteren</p>
+                <p class="contact-line"><strong>Telefoon:</strong><br><a href="tel:+32472279493">0472 27 94 93</a></p>
+                <p class="contact-line"><strong>Prijsindicatie:</strong><br>€ 10–20 per persoon</p>
+                <p class="contact-line"><strong>Status:</strong><br>Gesloten · gaat open op vrijdag om 15:00</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu">
+        <h2>Op het menu</h2>
+        <p>
+            Een greep uit wat je bij ons kunt drinken. Het aanbod kan variëren, vraag gerust naar de suggesties in het café.
+        </p>
+
+        <h3>Dranken</h3>
+        <div class="menu-item"><span>Lekkere Rosé</span><span>€5,00</span></div>
+        <div class="menu-item"><span>Aperol Spritz</span><span>€7,00</span></div>
+        <div class="menu-item"><span>Pils van het vat</span><span>€2,80</span></div>
+        <div class="menu-item"><span>Speciaalbier</span><span>€4,50</span></div>
+        <div class="menu-item"><span>Frisdranken</span><span>€2,50</span></div>
+        <div class="menu-item"><span>Koffie</span><span>€2,50</span></div>
+
+        <h3>Snacks</h3>
+        <div class="menu-item"><span>Notenmix</span><span>€3,00</span></div>
+        <div class="menu-item"><span>Kaasblokjes</span><span>€6,00</span></div>
+        <div class="menu-item"><span>Salamiplankje</span><span>€6,50</span></div>
+
+        <p class="cta">
+            Zin in iets? Spring gewoon binnen in de Zavelstraat 58 in Wetteren.
+        </p>
+    </section>
+
+    <section id="events">
+        <h2>Events & sfeer</h2>
+        <div class="info-grid">
+            <div class="card">
+                <h3>Oldtimers & Vespa-ritten</h3>
+                <p>
+                    Café De Lindekens is een plezante vertrek- en aankomstplaats voor Vespa- en oldtimerritten.
+                    Ideaal om af te spreken met vrienden en samen op pad te gaan.
+                </p>
+            </div>
+            <div class="card">
+                <h3>Leuke events</h3>
+                <p>
+                    Regelmatig organiseren we optredens, krulbol-avonden en andere gezellige activiteiten.
+                    Hou onze sociale media of het bord in het café in de gaten voor de volgende datum.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews">
+        <h2>Wat bezoekers zeggen</h2>
+        <div class="info-grid">
+            <div class="card review">
+                <div class="stars">★★★★★</div>
+                <strong>Christian Sermon</strong>
+                <p>
+                    “Plezante vertrek en aankomstplaats van Vespa-rit. Vriendelijk onthaal en bediening.”
+                </p>
+            </div>
+            <div class="card review">
+                <div class="stars">★★★★★</div>
+                <strong>N Ch</strong>
+                <p>
+                    “Super vriendelijke uitbaters, regelmatig leuke events. Ideale stopplaats voor oldtimers, fietsen en brommers.”
+                </p>
+            </div>
+            <div class="card review">
+                <div class="stars">★★★★★</div>
+                <strong>André Duytschaever</strong>
+                <p>
+                    “Gezellige bruine toffe kroeg waar dat men nog nen goeien dag tegen elkaar zegt, 
+                    ne keer kan zeveren met den cafébaas, optreden kan bijwonen, krulbollen en blijven hangen.”
+                </p>
+            </div>
+        </div>
+        <p class="cta">
+            Meer reviews vind je op Google Maps – zoek op “Café De Lindekens Wetteren”.
+        </p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact & route</h2>
+        <div class="info-grid">
+            <div>
+                <p class="contact-line"><strong>Adres</strong><br>Zavelstraat 58<br>9230 Wetteren</p>
+                <p class="contact-line"><strong>Telefoon</strong><br><a href="tel:+32472279493">0472 27 94 93</a></p>
+                <p class="contact-line"><strong>Openingsuren</strong><br>Raadpleeg Google Maps voor de meest recente openingsuren.</p>
+                <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Cafe+De+Lindekens+Zavelstraat+58+Wetteren" target="_blank" rel="noopener">
+                    Route naar Café De Lindekens
+                </a>
+            </div>
+            <div>
+                <iframe
+                    src="https://www.google.com/maps?q=Cafe+De+Lindekens+Zavelstraat+58+9230+Wetteren&output=embed"
+                    width="100%" height="280" loading="lazy" allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Café De Lindekens – Wetteren · Alle rechten voorbehouden
+    </footer>
+
+</body>
+</html>
